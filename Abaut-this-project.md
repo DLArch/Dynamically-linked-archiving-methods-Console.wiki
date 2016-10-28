@@ -1,2 +1,1 @@
-# What is it?
 Dynamically Linked Archiving Methods - this is modern archivator for all. **You can write and integrade Compressing Methods into this archivator.** You can integrade our FrameWork into your program or you can download fully worked compiled copy and use that as 7zip or WinRar.
