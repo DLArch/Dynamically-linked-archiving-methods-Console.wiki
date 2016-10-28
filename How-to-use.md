@@ -2,6 +2,9 @@
 Before using:
 * You need to download ar.exe(for zipping) dla.exe(main program) dar.exe(for unzipping) into one folder
 * You need to change directory in console to your folder with programs
+
+***
+
 Using:
   For Zipping:
  1. Put into console dla ar
@@ -10,6 +13,7 @@ Using:
      2nd - Path for archive with name
  1. Put parameters and press "Enter"
     After finish, program displayed how long lasted archiving process
+
   For UnZipping:
  1. Put into console dla dar
     dar take 2 parameters:
