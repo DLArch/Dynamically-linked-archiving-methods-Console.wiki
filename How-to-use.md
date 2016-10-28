@@ -9,8 +9,8 @@ Using:
   For Zipping:
  1. Put into console dla ar
     ar take 2 parameters:
-     1st - Folder/File path for zipping
-     2nd - Path for archive with name
+    1st - Folder/File path for zipping
+    2nd - Path for archive with name
  1. Put parameters and press "Enter"
     After finish, program displayed how long lasted archiving process
 
@@ -19,7 +19,7 @@ Using:
   For UnZipping:
  1. Put into console dla dar
     dar take 2 parameters:
-     1st - Path to the archive
-     2nd - Path to the folder in which to unpack
+    1st - Path to the archive
+    2nd - Path to the folder in which to unpack
  1. Put parameters and press "Enter"
     After finish, program displayed how long lasted unzipping process
