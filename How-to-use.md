@@ -19,7 +19,7 @@ Using:
   For UnZipping:
  1. Put into console dla dar
     dar take 2 parameters:
-     1st - path to the archive
-     2nd - path to the folder in which to unpack
+     1st - Path to the archive
+     2nd - Path to the folder in which to unpack
  1. Put parameters and press "Enter"
     After finish, program displayed how long lasted unzipping process
