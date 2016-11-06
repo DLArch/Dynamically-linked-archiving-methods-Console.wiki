@@ -108,6 +108,7 @@ namespace Method
     }
 }
 ```
+* JS
 
 * [How to use](https://github.com/MTKPMP12-13/Dynamically-linked-archiving-methods-Console/wiki/How-to-use)
 * [For Developers](https://github.com/MTKPMP12-13/Archiving-methods/wiki/For-Developers)
