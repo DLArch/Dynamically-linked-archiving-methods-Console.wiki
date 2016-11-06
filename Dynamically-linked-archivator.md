@@ -35,7 +35,7 @@ If you want to develop methods, you need to follow some rules:
 
 * DLL
 
-** You need make class with constructor:
+ * You need make class with constructor:
 ```CSHARP
 using System;
 
