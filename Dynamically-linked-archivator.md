@@ -8,6 +8,7 @@ You can select only one option:
 2. [Latest stable version](https://github.com/MTKPMP12-13/Stable_copy)
 3. [Installator]()
 
+
 * Methods
 
 ---
