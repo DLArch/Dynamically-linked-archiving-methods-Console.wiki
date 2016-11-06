@@ -1,14 +1,14 @@
 # About project
 Dynamically Linked Archiving Methods - this is modern archivator for all. It has GUI and Console versions. **You can write and integrade Compressing Methods into this archivator.** You can integrade our FrameWork into your program or you can download fully worked compiled copy and use that as 7zip or WinRar.
 
-***
+---
 
 # For consumers
 
 ## How to install
 You need [download](https://github.com/MTKPMP12-13/Stable_copy) last version. Or you can download [installator]().
 
-***
+---
 
 ## How to use
 ### Console:
@@ -35,7 +35,7 @@ If you want to develop methods, you need to follow some rules:
 
 * DLL
 
-1. You need make class with constructor:
+ 1. You need make class with constructor:
 ```CSHARP
 using System;
 
