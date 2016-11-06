@@ -2,6 +2,7 @@
 
 ## How to install
 You can select only one option:
+
 * [Methods](https://github.com/MTKPMP12-13/Archiving-methods/wiki/For-Consumers)
 * Main program:
 
