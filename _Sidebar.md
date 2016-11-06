@@ -1,1 +1,1 @@
-* [Dynamically linked archivator](https://github.com/MTKPMP12-13/Dynamically-linked-archiving-methods-Console/wiki/Dynamically-linked-archivator)
+* [Dla](https://github.com/MTKPMP12-13/Dynamically-linked-archiving-methods-Console/wiki/Dynamically-linked-archivator)
