@@ -2,6 +2,7 @@
 Dynamically Linked Archiving Methods - this is modern archivator for all. It has GUI and Console versions. **You can write and integrade Compressing Methods into this archivator.** You can integrade our FrameWork into your program or you can download fully worked compiled copy and use that as 7zip or WinRar.
 
 Advantages of our programm:
+
 1. You can take what you need
 1. First open source archivator
 1. It take some formats(zip, rar)
