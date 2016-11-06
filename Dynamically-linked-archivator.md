@@ -6,7 +6,7 @@ Dynamically Linked Archiving Methods - this is modern archivator for all. It has
 # For consumers
 
 ## How to install
- * You can select only one option:
+You can select only one option: 
 1. [Sourse code]()
 2. [Latest stable version](https://github.com/MTKPMP12-13/Stable_copy)
 3. [Installator]()
