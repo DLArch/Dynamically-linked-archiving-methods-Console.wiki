@@ -6,7 +6,7 @@ Dynamically Linked Archiving Methods - this is modern archivator for all. It has
 # For consumers
 
 ## How to install
-You can select only one option:` `
+You can select only one option:
 1. [Sourse code]()
 2. [Latest stable version](https://github.com/MTKPMP12-13/Stable_copy)
 3. [Installator]()
@@ -19,13 +19,13 @@ You can select only one option:` `
 ```
 $dla ar C:\Users C:\Archives\Archive76.dla
 ```
--- Where ```C:\Users``` - base folder for compress, ```C:\Users C:\Archives\Archive76.dla``` - archive destination.
+-- Where `C:\Users` - base folder for compress, `C:\Users C:\Archives\Archive76.dla` - archive destination.
 
 * For Unzip:
 ```
 $dla dar C:\Archives\Archive76.dla C:\NewFolderForArchive76
 ```
---Where ```C:\Archives\Archive76.dla``` - archive file, ```C:\NewFolderForArchive76``` - folder for unzipping(will be created).
+--Where `C:\Archives\Archive76.dla` - archive file, `C:\NewFolderForArchive76` - folder for unzipping(will be created).
 
 ### GUI:
 
