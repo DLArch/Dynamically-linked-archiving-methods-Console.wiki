@@ -3,7 +3,7 @@ Dynamically Linked Archiving Methods - this is modern archivator for all. It has
 
 Advantages of our programm:
 
-1. You can take what you need
-1. First open source archivator
+1. You can take what you need([Framework](https://github.com/MTKPMP12-13/Framework), [Console version](https://github.com/MTKPMP12-13/Dynamically-linked-archiving-methods-Console), [GUI version](https://github.com/MTKPMP12-13/Dynamically-linked-archiving-methods-GUI))
+1. Open source archivator
 1. It take some formats(zip, rar)
 1. Had GUI and Console interfaces
