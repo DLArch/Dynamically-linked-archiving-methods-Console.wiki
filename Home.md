@@ -3,7 +3,9 @@ Dynamically Linked Archiving Methods - this is modern archivator for all. It has
 
 ---
 
-* [How to install](https://github.com/MTKPMP12-13/Dynamically-linked-archiving-methods-Console/wiki/How-to-install)
+### How to install
+You need [download](https://github.com/MTKPMP12-13/Stable_copy) last version. Or you can download [installator]().
+
 * [How to use](https://github.com/MTKPMP12-13/Dynamically-linked-archiving-methods-Console/wiki/How-to-use)
 * [For Developers](https://github.com/MTKPMP12-13/Archiving-methods/wiki/For-Developers)
 * [Download](https://github.com/MTKPMP12-13/Stable_copy)
