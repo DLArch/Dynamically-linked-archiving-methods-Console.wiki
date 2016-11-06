@@ -26,8 +26,6 @@ $dla dar C:\Archives\Archive76.dla C:\NewFolderForArchive76
 ```
 --Where `C:\Archives\Archive76.dla` - archive file, `C:\NewFolderForArchive76` - folder for unzipping(will be created).
 
----
-
 ### GUI:
 
 
