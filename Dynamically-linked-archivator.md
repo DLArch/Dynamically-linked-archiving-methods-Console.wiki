@@ -37,7 +37,7 @@ If you want to develop methods, you need to follow some rules:
 
  * You need to make project with Portable Class Library (PCL) (For realize MVVM pattern)
  * You need make class with constructor:
-```CSHARP
+```CSharp
 using System;
 
 namespace Method
@@ -48,8 +48,8 @@ namespace Method
         /// Constructor for methods
         /// If Zip true then we need to call zip algorithm else unzip.
         /// </summary>
-        /// <param name="InputFileStream"> File stream with data </param>
-        /// <param name="OutputFileStream"> Clear stream for compressed/decompressed data </param>
+        /// <param name="InputFileStream"> Folder stream with data </param>
+        /// <param name="OutputFileStream"> Clear stream for compressed data </param>
         /// <param name="ZipFlag"> Flag of method. If ZipFlag = true then need to call zip method </param>
         public Method(System.IO.Stream InputFileStream, System.IO.Stream OutputFileStream, bool ZipFlag)
         {
@@ -65,10 +65,19 @@ namespace Method
                 DeCompress();
             }
         }
+        /// <summary>
+        /// Method for compressing data from BinFileReader and write into BinFileWriter
+        /// </summary>
         private void Compress()
         {
-            ;
+            for (; this.BinFileReader.BaseStream.Position < this.BinFileReader.BaseStream.Length;)
+            {
+                this.BinFileWriter.Write(this.BinFileReader.ReadByte());
+            }
         }
+        /// <summary>
+        /// Method for decompressing data from BinFileReader and write into BinFileWriter
+        /// </summary>
         private void DeCompress()
         {
             for (; this.BinFileReader.BaseStream.Position < this.BinFileReader.BaseStream.Length;)
@@ -76,11 +85,17 @@ namespace Method
                 this.BinFileWriter.Write(this.BinFileReader.ReadByte());
             }
         }
+        /// <summary>
+        /// Reader for input stream
+        /// </summary>
         private System.IO.BinaryReader BinFileReader
         {
             get;
             set;
         }
+        /// <summary>
+        /// Writer for input stream
+        /// </summary>
         private System.IO.BinaryWriter BinFileWriter
         {
             get;
@@ -88,7 +103,6 @@ namespace Method
         }
     }
 }
-
 ```
 
 * [How to use](https://github.com/MTKPMP12-13/Dynamically-linked-archiving-methods-Console/wiki/How-to-use)
