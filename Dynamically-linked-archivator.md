@@ -7,7 +7,7 @@ You can select only one option:
 1. [Sourse code](https://github.com/MTKPMP12-13/Dynamically-linked-archiving-methods-Console/wiki/Source-code)
 2. [Latest stable version](https://github.com/MTKPMP12-13/Stable_copy)
 3. [Installator]()
-
+-
 
 * Methods
 
