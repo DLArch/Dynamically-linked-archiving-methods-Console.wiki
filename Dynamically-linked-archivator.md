@@ -8,7 +8,7 @@ Dynamically Linked Archiving Methods - this is modern archivator for all. It has
 ## How to install
 You can select only one option:
 
-1. [Sourse code]()
+1. [Sourse code](https://github.com/MTKPMP12-13/Dynamically-linked-archiving-methods-Console/wiki/Source-code)
 2. [Latest stable version](https://github.com/MTKPMP12-13/Stable_copy)
 3. [Installator]()
 
