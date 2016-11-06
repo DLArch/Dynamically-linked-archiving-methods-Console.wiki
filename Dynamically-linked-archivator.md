@@ -9,7 +9,7 @@ You need [download](https://github.com/MTKPMP12-13/Stable_copy) last version. Or
 ---
 
 ## How to use
-### Console
+### Console:
 * For archivate:
 ```
 $dla ar C:\Users C:\Archives\Archive76.dla
@@ -22,7 +22,7 @@ $dla dar C:\Archives\Archive76.dla C:\NewFolderForArchive76
 ```
 --Where ```C:\Archives\Archive76.dla``` - archive file, ```C:\NewFolderForArchive76``` - folder for unzipping(will be created).
 
-### GUI
+### GUI:
 
 
 ---
