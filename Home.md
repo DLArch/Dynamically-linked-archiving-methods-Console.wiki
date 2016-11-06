@@ -7,4 +7,4 @@ Advantages of our programm:
 1. Open source archivator
 1. It take some formats(zip, rar)
 1. Had GUI and Console interfaces
-1. You can download or write your compress/decompress algorithms
+1. **You can** download or **write your compress/decompress algorithms**
