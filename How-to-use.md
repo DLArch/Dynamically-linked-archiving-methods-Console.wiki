@@ -1,5 +1,5 @@
-* All usage makes via command line (cmd.exe or command.com)
-Before using:
+**All usage makes via command line** (cmd.exe or command.com)
+###Before using:
   * You need to download ar.exe(for zipping) dla.exe(main program) dar.exe(for unzipping) into one folder
   * You need to change directory in console to your folder with programs
 
