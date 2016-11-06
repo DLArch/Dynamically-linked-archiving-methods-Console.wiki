@@ -35,6 +35,7 @@ If you want to develop methods, you need to follow some rules:
 
 * DLL
 
+ * You need to make project with Portable Class Library (PCL) (For realize MVVM pattern)
  * You need make class with constructor:
 ```CSHARP
 using System;
