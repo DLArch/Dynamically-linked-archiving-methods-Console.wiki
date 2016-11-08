@@ -1,9 +1,11 @@
 # For consumers
 
 ## How to install
-You can select only one option:
 
 * [Methods](https://github.com/MTKPMP12-13/Archiving-methods/wiki/For-Consumers)
+
+You can select only one option:
+
 * Main program:
 
 1. [Sourse code](https://github.com/MTKPMP12-13/Dynamically-linked-archiving-methods-Console/wiki/Source-code)
